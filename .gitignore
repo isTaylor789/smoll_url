@@ -1,0 +1,11 @@
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.vscode/
+.env
+.claude
+CLAUDE.md
+.rtk
+.pytest_cache
+bug

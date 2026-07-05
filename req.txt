@@ -1,0 +1,34 @@
+fastapi
+uvicorn[standard]
+
+# Database
+sqlalchemy
+asyncpg
+alembic
+
+# Redis
+redis
+
+# Validation
+pydantic
+
+# HTTP client
+httpx
+
+# Config
+python-dotenv
+
+# Logging
+loguru
+
+# Metrics
+prometheus-fastapi-instrumentator
+
+# Retries
+tenacity
+
+# Testing
+pytest
+pytest-asyncio
+pytest-httpx
+faker
